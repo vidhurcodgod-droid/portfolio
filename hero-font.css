@@ -1,0 +1,14 @@
+.title {
+  font-family: "Archivo", Arial, sans-serif;
+  font-size: clamp(76px, 13.2vw, 198px);
+  font-stretch: 125%;
+  font-style: normal;
+  font-weight: 900;
+  line-height: 0.82;
+  letter-spacing: -0.075em;
+}
+
+.title span:hover {
+  transform: translateX(12px) scaleX(1.025);
+  letter-spacing: -0.055em;
+}

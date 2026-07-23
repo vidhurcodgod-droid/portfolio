@@ -50,14 +50,14 @@ function Home() {
       <div className="skills-strip-fixed">
         <div className="skills-track">
           <span>Machine Learning</span><span>+</span>
-          <span>Web Development</span><span>+</span>
-          <span>Data Analysis</span><span>+</span>
+          <span>Full-Stack Development</span><span>+</span>
+          <span>Data Analytics</span><span>+</span>
           <span>React</span><span>+</span>
           <span>Python</span>
 
           <span>Machine Learning</span><span>+</span>
-          <span>Web Development</span><span>+</span>
-          <span>Data Analysis</span><span>+</span>
+          <span>Full-Stack Development</span><span>+</span>
+          <span>Data Analytics</span><span>+</span>
           <span>React</span><span>+</span>
           <span>Python</span>
         </div>
@@ -69,23 +69,40 @@ function Home() {
 
         <div className="project-box reveal delay-1">
           <div className="project-text">
-            <h2>House Price Prediction</h2>
-            <p>Machine Learning model using regression techniques.</p>
+            <h2>Real Estate Analytics Platform</h2>
+            <p>
+              Ongoing full-stack project combining housing market data analysis,
+              ML-based price prediction, and an interactive React dashboard.
+            </p>
           </div>
           <img
-            src="https://images.unsplash.com/photo-1560518883-ce09059eeffa?auto=format&fit=crop&w=900&q=80"
-            alt="project"
+            src="https://images.unsplash.com/photo-1582407947304-fd86f028f716?auto=format&fit=crop&w=900&q=80"
+            alt="real estate analytics platform"
           />
         </div>
 
         <div className="project-box reveal delay-2">
           <div className="project-text">
-            <h2>2D Platformer Game</h2>
-            <p>Unity-based game with custom mechanics and UI.</p>
+            <h2>House Price Prediction</h2>
+            <p>
+              Machine learning model using regression techniques — data cleaning,
+              feature engineering, and model evaluation in Python.
+            </p>
+          </div>
+          <img
+            src="https://images.unsplash.com/photo-1560518883-ce09059eeffa?auto=format&fit=crop&w=900&q=80"
+            alt="house price prediction"
+          />
+        </div>
+
+        <div className="project-box reveal delay-3">
+          <div className="project-text">
+            <h2>Run &amp; Rise — 2D Platformer</h2>
+            <p>Unity-based game with custom mechanics, level design, and UI.</p>
           </div>
           <img
             src="https://images.unsplash.com/photo-1550745165-9bc0b252726f?auto=format&fit=crop&w=900&q=80"
-            alt="game"
+            alt="2d platformer game"
           />
         </div>
       </section>
@@ -97,15 +114,27 @@ function Home() {
         <div className="about-container">
           <div className="about-left">
             <p className="reveal delay-1">
-              I’m a Computer Science undergraduate at Mahindra University, focused on building intelligent systems and modern web applications.
+              I’m a Computer Science undergraduate at Mahindra University who works
+              across three areas: data analytics, AI &amp; machine learning, and
+              full-stack development. I like problems where all three meet — taking
+              raw data, learning something from it, and shipping it as a product
+              people can actually use.
             </p>
 
             <p className="reveal delay-2">
-              I have worked on machine learning systems, web apps, and Unity projects.
+              On the data side, I work with Python, Pandas and SQL to clean,
+              explore and visualize datasets. In AI/ML, I build and evaluate
+              models — from regression and classification to end-to-end
+              prediction pipelines. On the full-stack side, I build responsive
+              web applications with React on the front end and API-driven
+              back ends.
             </p>
 
             <p className="reveal delay-3">
-              My goal is to grow as a developer and build impactful systems.
+              Right now I’m building a real estate project that brings all of
+              this together — analyzing housing market data, predicting prices
+              with machine learning, and presenting the results through a
+              full-stack web application.
             </p>
           </div>
 
@@ -123,25 +152,25 @@ function Home() {
             <div className="exp-item">
               <div>
                 <h3>Skills</h3>
-                <p>Python · React · SQL · ML</p>
+                <p>Data Analytics · AI/ML · Full-Stack</p>
               </div>
               <span>Core</span>
             </div>
 
             <div className="exp-item">
               <div>
-                <h3>Projects</h3>
-                <p>ML Models · Game Dev · Web Apps</p>
+                <h3>Stack</h3>
+                <p>Python · SQL · React · Pandas · scikit-learn</p>
               </div>
-              <span>Built</span>
+              <span>Tools</span>
             </div>
 
             <div className="exp-item">
               <div>
-                <h3>Interests</h3>
-                <p>AI · Systems · Problem Solving</p>
+                <h3>Projects</h3>
+                <p>Real Estate Platform · ML Models · Game Dev</p>
               </div>
-              <span>Focus</span>
+              <span>Built</span>
             </div>
           </div>
         </div>
